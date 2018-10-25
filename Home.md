@@ -10,6 +10,11 @@ Welcome to the DeepJetCore wiki!
 
 * Head back to the installation instructions for the stable version (currently available on [the DeepJet repository](https://www.github.com/DL4Jets/DeepJetCore)).
 
+* Pull the [docker image](https://hub.docker.com/r/swapneelm/deepjet/) if you want to play around with DeepJet (needs ROOT data)
+
+        $ docker pull swapneelm/deepjet
+
+
 ### Development Release
 
 * [Installation instructions for the development version](https://github.com/SwapneelM/DeepJetCore/blob/python-package/PYPKG.md)
